@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "testy123-jyqh.aternos.me",
-    "port": 55143,
-    "version": "1.21.1"
+    "ip": "UnboundSMP-p8oy.aternos.me:52446",
+    "port": 52446,
+    "version": "1.21.11"
   },
   "position": {
     "enabled": true,
